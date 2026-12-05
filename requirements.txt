@@ -1,0 +1,2 @@
+# Intentionally empty: the solution uses only the Python 3.11+ standard library.
+# (Tests use unittest; they are also discoverable by pytest if you prefer it.)

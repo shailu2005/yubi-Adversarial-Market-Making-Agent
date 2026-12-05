@@ -1,0 +1,10 @@
+[project]
+name = "yubi-mm-challenge"
+version = "1.0.0"
+description = "Adversarial market-making agent with matching engine, simulator and risk gate"
+requires-python = ">=3.11,<3.13"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
