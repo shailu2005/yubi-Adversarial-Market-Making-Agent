@@ -1,9 +1,9 @@
 # Problem 3 – Adversarial Market-Making Agent
 
-**Candidate Name:** [Your Full Name]
-**Institution & Roll Identifier:** [VIT | Your Roll Number]
-**GitHub Repository Link:** [https://github.com/YOUR-HANDLE/yubi-challenge-3-market-making]
-**Target Commit Hash:** [7–40 char SHA]
+Candidate Name:[Venkata Sai Shailendra Raju Gundarapu]
+Institution & Roll Identifier:[VIT | 23BCE1009]
+GitHub Repository Link:[https://github.com/shailu2005/yubi-Adversarial-Market-Making-Agent]
+Target Commit Hash:[cbc3cad080f2ee250c2e9824d0aa7404635e36e5]
 
 ## 1. Problem Definition
 Quote two-sided liquidity so spread capture exceeds losses to **informed traders** (who know value before quotes update) and **manipulators** (who fake order flow), while never breaching risk limits. Naive quoting fails because fills are *conditional on being wrong*.
